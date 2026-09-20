@@ -11,4 +11,6 @@ plotly
 xgboost
 nbformat
 nltk
-
+streamlit
+boto3
+joblib
