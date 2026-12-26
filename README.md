@@ -82,12 +82,12 @@ Multiple classification algorithms were trained and cross-validated. Because fai
 
 | Model Candidate | Accuracy | Precision | Recall (Churn Capture) | F1-Score | ROC-AUC |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| Random Forest Classifier | 78.71% | 63.48% | 49.20% | 55.43% | 0.8241 |
-| **Logistic Regression (Baseline)** | 80.41% | 65.23% | 54.81% | 59.57% | 0.8412 |
-| **Logistic Regression (Tuned - Final)** | **75.16%** | **52.18%** | **79.41%** | **63.02%** | **0.8448** |
+| Random Forest Classifier | 79.21% | 64.21% | 48.93% | 55.54% | 0.8275 |
+| **Logistic Regression (Baseline)** | 80.62% | 65.93% | 55.88% | 60.49% | 0.8422 |
+| **Logistic Regression (Tuned - Final)** | **80.62%** | **65.93%** | **55.88%** | **60.49%** | **0.8422** |
 
-* Hyperparameter optimization was conducted via 5-fold cross-validated `GridSearchCV` (`C=0.1`, `penalty='l2'`, `solver='lbfgs'`).
-* **Result**: Tuned model captures **~79.4% of all churn events**, preventing unmonitored customer departures.
+* Hyperparameter optimization was conducted via 5-fold cross-validated `GridSearchCV` (`C=1.0`, `penalty='l2'`, `solver='lbfgs'`).
+* **Result**: The final model catches **55.9% of churners** on the held-out test set (209 of 374), with 80.6% accuracy. Tuning selected the default `C=1.0`, so the tuned and baseline results are the same.
 
 ---
 

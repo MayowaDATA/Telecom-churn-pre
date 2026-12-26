@@ -106,13 +106,13 @@ st.markdown(f"""
 kpi1, kpi2, kpi3, kpi4 = st.columns(4)
 
 with kpi1:
-    st.metric(label="Benchmark Churn Rate", value="26.5%", delta="-1.8% MoM")
+    st.metric(label="Benchmark Churn Rate", value="26.5%")
 with kpi2:
-    st.metric(label="Model ROC-AUC", value="0.842", delta="+0.03 Tuned")
+    st.metric(label="Model ROC-AUC", value="0.842")
 with kpi3:
     st.metric(label="Primary Churn Driver", value="Month-to-Month", delta="Contract Risk", delta_color="inverse")
 with kpi4:
-    st.metric(label="Recall (Churn Capture)", value="79.4%", delta="Optimized")
+    st.metric(label="Recall (Churn Capture)", value="55.9%")
 
 st.markdown("---")
 
